@@ -1218,185 +1218,101 @@ START / CALL TO ACTION ↓
 FOOTER ↓
 
 */
-
-  footer {
-  padding: 96px 32px;
+footer {
+  padding: 80px 32px;
   background-color: #6415ff;
-  margin-bottom: -32px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  text-decoration-line: white;
 }
-.footer__text {
-  color: white;
-  font-size: 16px;
-  line-height: 1.6;
+
+footer * {
+  color: #fff;
 }
+
+.footer__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
 .footer__links {
   display: flex;
-  gap: 16px;
-  align-items: center;
-  
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 32px;
 }
-.footer__links a {
-  color: white;
-  font-size: 16px;
-  line-height: 1.6;
-  text-decoration: none;
-}
-.footer__links a:hover {
-  color: #15ffff;
-  text-decoration: underline;
-}
-.footer__link--primary {
-  background-color: white;
-  color: white
-  padding: 10px 32px;
-  border-radius: 9999px;
-  text-decoration: none;
-}
-.footer__icons {
+
+.footer__column {
   display: flex;
-  gap: 16px;
-  align-items: center;
-  size-adjust: 20%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
 }
-.footer__icons img {
-  width: 20px;
-  height: 20px;
-  display: block;
-}
-.footer__social-link {
-  color: white;
+
+.footer__column h4 {
   font-size: 16px;
-  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.footer__column a {
+  font-size: 14px;
   text-decoration: none;
 }
-.footer__social-link:hover {
-  color: #15ffff;
+
+.footer__column a:hover {
   text-decoration: underline;
 }
-.footer__logo {
-  position: absolute;
-  bottom: 16px;
-  right: 16px;
-  width: 50px;
-  height: auto;
-  padding: 8px;
-}
-.footer__logo img {
-  width: 100%;
-  height: auto;
-  display: block;
-  padding: 8px;
-}
-.footer__logo img:hover {
-  filter: invert(26%) sepia(94%) saturate(7476%) hue-rotate(261deg)
-    brightness(94%) contrast(115%);
-}
-.footer__main{
+
+.footer__bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 0;
-}
-.footer__link--PRODUCT:hover {
-  color: #15ffff;
-  text-decoration: underline;
-}
-.footer__main a {
-  color: white;
-  text-decoration: none;
-  padding: 8px 16px;
-
-}
-.footer__main a:hover {
-  color: #15ffff;
-  text-decoration: underline;
-}
-.footer__primary {
-  background-color: white;
-  color: #f7f7f8;
-  padding: 10px 32px;
-  border-radius: 9999px;
-  text-decoration: none;
-}
-.footer__primary:hover {
-  background-color: #15ffff;
-  color: white;
-  text-decoration: none;
-}
-.footer__press {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  size-adjust: 20%;
-}
-.footer__press img {
-  width: 20px;
-  height: 20px;
-  display: block;
+  gap: 32px;
+  margin-top: 64px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.footer__press a {
-  color: white;
-  font-size: 16px;
-  line-height: 1.6;
-  text-decoration: none;
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
-.footer__press a:hover {
-  color: #15ffff;
-  text-decoration: underline;
+
+.footer__brand img {
+  width: 32px;
+  height: 32px;
 }
-.footer__press-link {
-  color: white;
-  font-size: 16px;
-  line-height: 1.6;
-  text-decoration: none;
+
+.footer__brand span {
+  font-size: 20px;
+  font-weight: 800;
 }
-.footer__press-link:hover {
-  color: #15ffff;
-  text-decoration: underline;
+
+.footer__copyright {
+  font-size: 14px;
+  color: #e5e7eb;
+  text-align: center;
 }
-.footer__press-link img {
-  width: 20px;
-  height: 20px;
-  display: block;
-}
-.footer__team {
+
+.footer__social-links {
   display: flex;
   gap: 16px;
+}
+
+.footer__social-links a {
+  display: flex;
+  justify-content: center;
   align-items: center;
-  size-adjust: 20%;
-}
-.footer__team img {
-  width: 20px;
-  height: 20px;
-  display: block;
-}
-.footer__team a {
-  color: white;
-  font-size: 16px;
-  line-height: 1.6;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #fff;
   text-decoration: none;
 }
-.footer__team a:hover {
-  color: #15ffff;
-  text-decoration: underline;
+
+.footer__social-links i {
+  color: #243e63;
 }
-.footer__team-link {
-  color: white;
-  font-size: 16px;
-  line-height: 1.6;
-  text-decoration: none;
-}
-.footer__team-link:hover {
-  color: #85ebeb;
-  text-decoration: underline;
-  padding-left: 8px;
+
 }
 
 /* 
@@ -1422,12 +1338,6 @@ MOBILE RESPONSIVENESS ↓
     background-color: white;
     margin-bottom: 32px;
   }
-  .footer {
-    padding: 80px 32px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: -32px;
 }
 
 @media (max-width: 768px) {
@@ -1521,3 +1431,15 @@ MOBILE RESPONSIVENESS ↓
     width: 100%;
     max-width: 350px;
   }
+
+@media (max-width: 768px) {
+  .footer__bottom {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer__column {
+    width: calc(50% - 16px);
+  }
+}
