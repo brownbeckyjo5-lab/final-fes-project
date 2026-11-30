@@ -889,7 +889,7 @@ VALUES ↓
   font-size: 36px;
   text-align: left;
 }
-.principles__image{
+.principles__image {
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -1118,8 +1118,7 @@ pricing button {
   margin-top: 12px;
 }
 
-.pricing__card:nth-child(2)
- .pricing__monthly {
+.pricing__card:nth-child(2) .pricing__monthly {
   color: white;
 }
 /* 
@@ -1156,7 +1155,6 @@ TESTIMONIALS ↓
   display: block;
   image-rendering: optimizeQuality;
   size-adjust: 20%;
- 
 }
 .testimonials__list {
   display: flex;
@@ -1429,6 +1427,7 @@ MOBILE RESPONSIVENESS ↓
     width: 100%;
     max-width: 350px;
   }
+}
 
 @media (max-width: 768px) {
   .footer__bottom {
