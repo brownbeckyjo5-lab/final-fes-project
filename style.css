@@ -1210,6 +1210,46 @@ START / CALL TO ACTION ↓
   position: relative;
   overflow: hidden;
 }
+.get-started__text {
+      width: 100%;
+    background-color: #6415ff;
+    border-radius: 8px;
+    padding: 80px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.get-started__image {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.start__subtitle {
+    color: white;
+    font-size: 24px;
+    max-width: 400px;
+}
+
+.get-started__text .btn--primary {
+    background-color: coral;
+    color: white;
+}
+.get-started__text .btn--primary:last-child {
+    background-color: transparent;
+    border: 1px solid white;
+}
+
+  .get-started .btn-btn__image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
 
 /* 
 
@@ -1310,7 +1350,11 @@ footer * {
 .footer__social-links i {
   color: #243e63;
 }
-
+.footer__logo--img {
+  width: 50px;
+  height: auto;
+  margin-top: 16px;
+}
 /* 
 
 MOBILE RESPONSIVENESS ↓
