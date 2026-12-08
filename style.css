@@ -1135,6 +1135,14 @@ TESTIMONIALS ↓
   width: 100%;
   height: auto;
 }
+.testimonial {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  height: auto;
+}
+
 .testimonials__text {
   width: 50%;
   display: flex;
@@ -1149,8 +1157,8 @@ TESTIMONIALS ↓
 .testimonials__image {
   width: 50%;
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content: right;
+  align-items: right;
   size-adjust: 20%;
   mask-image: 20%;
 }
@@ -1160,6 +1168,7 @@ TESTIMONIALS ↓
   display: block;
   image-rendering: optimizeQuality;
   size-adjust: 20%;
+  align-content: right;
 }
 .testimonials__list {
   display: flex;
@@ -1168,13 +1177,7 @@ TESTIMONIALS ↓
   width: 100%;
   height: auto;
 }
-.testimonial {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  width: 100%;
-  height: auto;
-}
+
 .testimonial__avatar {
   width: 64px;
   height: 64px;
@@ -1232,6 +1235,10 @@ TESTIMONIALS ↓
   display: flex;
   align-items: center;
   gap: 16px;
+}
+
+.testimonial__rating i {
+  color: #f6ad55;
 }
 
 /* 
