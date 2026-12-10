@@ -840,6 +840,33 @@ VALUES ↓
   margin: 0;
   padding: 0;
 }
+.values__title--Affordable {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  margin-right: 0;
+  width: 100%;
+  padding: 0;
+  font-size: 36px;
+}
+
+.values__title--Professionalism {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  margin-right: 0;
+  width: 100%;
+  padding: 0;
+  font-size: 36px;
+}
+
+values__description {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
 
 .values__title {
   text-align: right;
