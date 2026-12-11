@@ -1215,17 +1215,15 @@ TESTIMONIALS ↓
 .testimonials__image {
   width: 50%;
   display: flex;
-  justify-content: right;
-  align-items: right;
-  size-adjust: 20%;
-  mask-image: 20%;
+  justify-content: center;
+  align-items: center;
 }
 .testimonials__image img {
   width: 50%;
   height: auto;
   display: block;
   image-rendering: optimizeQuality;
-  size-adjust: 20%;
+  size-adjust: 15%;
   align-content: right;
 }
 .testimonials__list {
