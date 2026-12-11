@@ -798,6 +798,27 @@ STEPS ↓
   padding-left: 50px;
   margin-bottom: 20px;
 }
+.fa-dollar-sign,
+.fa-briefcase {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.fa-dollar-sign {
+  background-color: #9ae6b4;
+  color: #276749;
+}
+
+.fa-briefcase {
+  background-color: #feb2b2;
+  color: #9b2c2c;
+}
+
 .steps__list li::before {
   content: "0" counter(step);
   position: absolute;
@@ -825,11 +846,17 @@ VALUES ↓
   margin: 0;
   padding: 0;
 }
-.values__text,
 .values__image {
   width: 50%;
 }
-.values__text,
+.values__text {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
 .values__image {
   width: 50%;
 }
@@ -842,7 +869,7 @@ VALUES ↓
 }
 .values__title--Affordable {
   text-align: right;
-  display: flex;
+  display: right;
   flex-direction: column;
   margin-right: 0;
   width: 100%;
@@ -852,7 +879,7 @@ VALUES ↓
 
 .values__title--Professionalism {
   text-align: right;
-  display: flex;
+  display: right;
   flex-direction: column;
   margin-right: 0;
   width: 100%;
@@ -860,7 +887,7 @@ VALUES ↓
   font-size: 36px;
 }
 
-values__description {
+.values__text {
   text-align: right;
   display: flex;
   flex-direction: column;
@@ -908,6 +935,12 @@ values__description {
   margin: 0;
   padding: 0;
 }
+.values__text--feature-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .principles__title {
   display: flex;
   flex-direction: column;
@@ -937,6 +970,7 @@ values__description {
   padding: 0;
   text-align: left;
 }
+
 
 /*
 
@@ -1548,5 +1582,10 @@ MOBILE RESPONSIVENESS ↓
 @media (max-width: 480px) {
   .footer__column {
     width: calc(50% - 16px);
+  }
+}
+@media (max-width: 360px) {
+  .footer__column {
+    width: 100%;
   }
 }
