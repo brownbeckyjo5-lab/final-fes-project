@@ -855,7 +855,7 @@ VALUES ↓
   display: flex;
   flex-direction: column;
   margin: 0;
-  padding: 0;
+  padding-right: 64px;
 }
 
 .values__label {
@@ -895,7 +895,9 @@ VALUES ↓
   margin-right: 0;
   width: 100%;
   padding: 0;
-  font-size: 36px;
+  font-size: 48px;
+  margin-top: 16px;
+  margin-bottom: 32px;
 }
 
 .values__description {
@@ -904,6 +906,7 @@ VALUES ↓
   flex-direction: column;
   margin: 0;
   padding: 0;
+  margin-top: 16px;
 }
 
 .values__image {
@@ -925,6 +928,7 @@ VALUES ↓
   display: flex;
   gap: 32px;
   margin: 32px 0;
+  margin-top: 16px;
 }
 .values__list > div {
   flex: 1;
@@ -935,10 +939,13 @@ VALUES ↓
   display: block;
 }
 
-.values__feature-header {
+.values__feature-header i {
   display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
 }
 
 .principles__title {
