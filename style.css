@@ -1634,3 +1634,14 @@ MOBILE RESPONSIVENESS ↓
     width: 100%;
   }
 }
+@media (min-width: 769px) {
+  #testimonials .testimonials__image {
+    width: 45%;
+    max-width: 45%;
+  }
+
+  #testimonials .testimonials__text {
+    flex: 1;
+    min-width: 0;
+  }
+}
