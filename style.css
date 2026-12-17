@@ -939,6 +939,12 @@ VALUES ↓
   display: block;
 }
 
+.values__feature-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .values__feature-header i {
   display: flex;
   justify-content: center;
