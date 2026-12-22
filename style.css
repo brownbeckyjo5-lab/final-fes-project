@@ -17,8 +17,7 @@ body {
   overflow-x: hidden;
   display: flex;
   flex-direction: column;
-  border: 1px solid #6415ff;
-  border-image: linear-gradient(to right, #6415ff, #f7fafc);
+  background: white;
 }
 .quality__title {
   font-size: 36px;
@@ -147,7 +146,6 @@ nav {
   justify-content: space-between;
   align-items: center;
   font-size: 16px;
-  border: 1px solid #6415ff;
   padding: 12px 24px;
   width: 100%;
   height: auto;
@@ -426,13 +424,6 @@ header {
   color: #1a202c;
   font-size: 30px;
   font-weight: 600;
-  border-bottom: 1px solid #6415ff;
-  border-top: 1px solid #6415ff;
-  border-radius: 8px;
-  border: #1a202c;
-  border-width: 1px;
-  border-style: solid;
-  border: none;
 }
 .header-text {
   width: 40%;
