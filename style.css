@@ -539,6 +539,7 @@ FEATURES ↓
   width: 100%;
   height: auto;
 }
+
 .features__intro {
   width: 100%;
   text-align: center;
@@ -709,7 +710,7 @@ QUALITY WORK ↓
 }
 
 #quality .quality__image {
-  width: 50%;
+  width: 100%;
 }
 
 #quality .quality__image img {
@@ -719,7 +720,7 @@ QUALITY WORK ↓
 }
 
 #quality .quality__text {
-  width: 50%;
+  width: 100%;
 }
 .container {
   padding: 80px 0;
@@ -746,7 +747,7 @@ STEPS ↓
 }
 
 #steps .steps__image {
-  width: 50%;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -754,7 +755,7 @@ STEPS ↓
 }
 
 #steps .steps__text {
-  width: 50%;
+  width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -838,7 +839,7 @@ VALUES ↓
   padding: 0;
 }
 .values__image {
-  width: 50%;
+  width: 100%;
   text-align: right;
 }
 .values__text {
@@ -877,7 +878,7 @@ VALUES ↓
 }
 
 .values__text {
-  width: 50%;
+  width: 100%;
   align-items: flex-start;
 }
 
@@ -1018,9 +1019,11 @@ pricing button {
   margin: 0;
   padding: 0;
 }
+
 .pricing__image {
   text-align: center;
   display: flex;
+  display: none;
   flex-direction: column;
   margin: 0;
   padding: 0;
@@ -1234,7 +1237,7 @@ TESTIMONIALS ↓
   align-items: right;
 }
 .testimonials__image img {
-  width: 50%;
+  width: 100%;
   height: auto;
   display: block;
   image-rendering: optimizeQuality;
@@ -1364,7 +1367,7 @@ START / CALL TO ACTION ↓
 }
 
 .get-started__image {
-  width: 50%;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1647,5 +1650,17 @@ MOBILE RESPONSIVENESS ↓
   #testimonials .testimonials__text {
     flex: 1;
     min-width: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .feature {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav__links {
+    display: none;
   }
 }
