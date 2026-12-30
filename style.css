@@ -20,7 +20,7 @@ body {
   background: white;
 }
 .quality__title {
-  font-size: 36px;
+  font-size: 16px;
   margin-bottom: 24px;
 }
 
@@ -422,7 +422,7 @@ header {
   padding: 96px 0;
   background-color: white;
   color: #1a202c;
-  font-size: 30px;
+  font-size: 48px;
   font-weight: 600;
 }
 .header-text {
@@ -613,6 +613,13 @@ FEATURES ↓
   text-align: left;
   height: auto;
 }
+.feature__image--wrapper {
+  display: flex;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 500px;
+}
+
 
 .feature list li {
   display: flex;
@@ -783,6 +790,11 @@ STEPS ↓
   width: 100%;
   height: auto;
   display: block;
+}
+.steps__title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 24px;
 }
 
 .steps__list {
@@ -1571,6 +1583,7 @@ MOBILE RESPONSIVENESS ↓
   #values .row {
     flex-direction: column;
     align-items: center;
+   }
   }
   #features .row__narrow {
     flex-direction: column;
@@ -1714,7 +1727,9 @@ MOBILE RESPONSIVENESS ↓
   #testimonials .testimonials__image {
     width: 45%;
     max-width: 45%;
+    border-radius: 500px;
   }
+   
 
   #testimonials .testimonials__text {
     flex: 1;
